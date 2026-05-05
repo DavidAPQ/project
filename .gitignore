@@ -1,0 +1,10 @@
+#archivos del sistema
+.DS_Store
+Thumbs.db
+#carpetas de dependencia
+node_modules/
+#arhivos de entorno
+.env
+#archivos de mi id
+.vscode/
+.idea/

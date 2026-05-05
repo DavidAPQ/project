@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DS Store — Tecnología de Élite</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">DS<span>Store</span></div>
+    <ul class="nav-links">
+      <li><a href="#productos">Productos</a></li>
+      <li><a href="#specs">Specs</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+    </ul>
+    <div class="nav-badge">La Paz · Bolivia</div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-noise"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow" data-reveal>Colección 2026</p>
+      <h1 class="hero-title" data-reveal>
+        COMPUTA<br/>
+        <span class="outline">DORAS</span><br/>
+        DE ALTA<br/>
+        GAMA
+      </h1>
+      <p class="hero-desc" data-reveal>
+        Rendimiento sin compromisos. Diseño sin concesiones.<br/>
+        Tecnología que redefine lo posible.
+      </p>
+      <a href="#productos" class="btn-primary" data-reveal>Ver colección →</a>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-orb"></div>
+      <div class="hero-stat-block">
+        <div class="hero-stat"><span class="stat-num" data-count="4000">0</span><span>GHz max</span></div>
+        <div class="hero-stat"><span class="stat-num" data-count="128">0</span><span>GB RAM</span></div>
+        <div class="hero-stat"><span class="stat-num" data-count="8">0</span><span>TB SSD</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker-wrap">
+    <div class="ticker">
+      <span>MacBook Pro M4 Max</span><span>·</span>
+      <span>Dell XPS 15</span><span>·</span>
+      <span>Lenovo ThinkPad X1</span><span>·</span>
+      <span>ASUS ROG Zephyrus</span><span>·</span>
+      <span>HP Spectre x360</span><span>·</span>
+      <span>Razer Blade 16</span><span>·</span>
+      <span>Surface Laptop Studio</span><span>·</span>
+      <span>MacBook Pro M4 Max</span><span>·</span>
+      <span>Dell XPS 15</span><span>·</span>
+      <span>Lenovo ThinkPad X1</span><span>·</span>
+      <span>ASUS ROG Zephyrus</span><span>·</span>
+      <span>HP Spectre x360</span><span>·</span>
+    </div>
+  </div>
+
+  <!-- PRODUCTOS -->
+  <section class="productos" id="productos">
+    <div class="section-header">
+      <p class="section-tag">— Catálogo</p>
+      <h2 class="section-title" data-reveal>Nuestros<br/><em>Equipos</em></h2>
+    </div>
+
+    <div class="cards-grid" id="cardsGrid">
+
+      <article class="card" data-category="ultrabook">
+        <div class="card-badge">Más Vendido</div>
+        <div class="card-top">
+          <div class="card-img macbook"></div>
+          <div class="card-price">$2,499</div>
+        </div>
+        <div class="card-body">
+          <p class="card-brand">Apple</p>
+          <h3 class="card-name">MacBook Pro M4 Max</h3>
+          <p class="card-desc">El chip M4 Max de Apple entrega hasta 4.4 GHz con 14 núcleos de CPU y 32 de GPU, capaz de mover cargas de trabajo de edición de video 4K de forma sostenida sin ventilador audible.</p>
+          <ul class="card-specs">
+            <li><span>CPU</span>M4 Max 14-core</li>
+            <li><span>RAM</span>96 GB Unificada</li>
+            <li><span>SSD</span>2 TB NVMe</li>
+            <li><span>Pantalla</span>16" Liquid Retina XDR</li>
+          </ul>
+        </div>
+        <button class="card-btn">Ver detalles</button>
+      </article>
+
+      <article class="card card--accent" data-category="gaming">
+        <div class="card-badge badge--hot">Gaming</div>
+        <div class="card-top">
+          <div class="card-img rog"></div>
+          <div class="card-price">$3,199</div>
+        </div>
+        <div class="card-body">
+          <p class="card-brand">ASUS ROG</p>
+          <h3 class="card-name">Zephyrus G16 2025</h3>
+          <p class="card-desc">Con la RTX 5080 y el Ryzen AI 9 HX 370, el Zephyrus G16 es la bestia gaming más compacta del mercado: 2240×1400 a 240 Hz en un chasis de 1.85 kg.</p>
+          <ul class="card-specs">
+            <li><span>CPU</span>Ryzen AI 9 HX 370</li>
+            <li><span>GPU</span>RTX 5080 12GB</li>
+            <li><span>RAM</span>32 GB DDR5</li>
+            <li><span>Pantalla</span>16" OLED 240Hz</li>
+          </ul>
+        </div>
+        <button class="card-btn">Ver detalles</button>
+      </article>
+
+      <article class="card" data-category="ultrabook">
+        <div class="card-top">
+          <div class="card-img dell"></div>
+          <div class="card-price">$1,799</div>
+        </div>
+        <div class="card-body">
+          <p class="card-brand">Dell</p>
+          <h3 class="card-name">XPS 15 2025</h3>
+          <p class="card-desc">El XPS 15 redefine el estándar profesional: pantalla OLED táctil 3.5K, batería de 86 Wh y el procesador Intel Core Ultra 9 185H, todo en un chasis de aluminio mecanizado de 1.86 kg.</p>
+          <ul class="card-specs">
+            <li><span>CPU</span>Intel Core Ultra 9</li>
+            <li><span>GPU</span>RTX 4070 8GB</li>
+            <li><span>RAM</span>64 GB LPDDR5</li>
+            <li><span>Pantalla</span>15.6" OLED 3.5K</li>
+          </ul>
+        </div>
+        <button class="card-btn">Ver detalles</button>
+      </article>
+
+      <article class="card" data-category="business">
+        <div class="card-badge badge--pro">Pro</div>
+        <div class="card-top">
+          <div class="card-img thinkpad"></div>
+          <div class="card-price">$2,099</div>
+        </div>
+        <div class="card-body">
+          <p class="card-brand">Lenovo</p>
+          <h3 class="card-name">ThinkPad X1 Carbon Gen 13</h3>
+          <p class="card-desc">El portátil empresarial más ligero con certificación MIL-SPEC. Pesa apenas 1.12 kg, ofrece hasta 15 horas de batería y cuenta con Wi-Fi 7 integrado y pantalla IPS anti-reflejo de 2.8K.</p>
+          <ul class="card-specs">
+            <li><span>CPU</span>Intel Core Ultra 7</li>
+            <li><span>RAM</span>32 GB LPDDR5x</li>
+            <li><span>SSD</span>1 TB PCIe 5.0</li>
+            <li><span>Peso</span>1.12 kg</li>
+          </ul>
+        </div>
+        <button class="card-btn">Ver detalles</button>
+      </article>
+
+      <article class="card" data-category="gaming">
+        <div class="card-top">
+          <div class="card-img razer"></div>
+          <div class="card-price">$3,499</div>
+        </div>
+        <div class="card-body">
+          <p class="card-brand">Razer</p>
+          <h3 class="card-name">Blade 16 2025</h3>
+          <p class="card-desc">El Razer Blade 16 incorpora la primera pantalla dual-mode del sector: cambia entre 4K@60Hz para creación y FHD@240Hz para gaming, con RTX 5090 y chasis CNC negro mate.</p>
+          <ul class="card-specs">
+            <li><span>CPU</span>Intel Core Ultra 9 275HX</li>
+            <li><span>GPU</span>RTX 5090 16GB</li>
+            <li><span>RAM</span>64 GB DDR5</li>
+            <li><span>Pantalla</span>16" Dual-Mode Mini-LED</li>
+          </ul>
+        </div>
+        <button class="card-btn">Ver detalles</button>
+      </article>
+
+      <article class="card" data-category="ultrabook">
+        <div class="card-top">
+          <div class="card-img hp"></div>
+          <div class="card-price">$1,599</div>
+        </div>
+        <div class="card-body">
+          <p class="card-brand">HP</p>
+          <h3 class="card-name">Spectre x360 14 2025</h3>
+          <p class="card-desc">El convertible premium de HP con bisagra 2-en-1, pantalla AMOLED 2.8K con tasa variable entre 48 y 120 Hz, y la IA on-device de Intel Lunar Lake para tareas creativas y productividad.</p>
+          <ul class="card-specs">
+            <li><span>CPU</span>Intel Core Ultra 7 258V</li>
+            <li><span>RAM</span>32 GB LPDDR5x</li>
+            <li><span>SSD</span>2 TB PCIe 4.0</li>
+            <li><span>Pantalla</span>14" AMOLED 2.8K 120Hz</li>
+          </ul>
+        </div>
+        <button class="card-btn">Ver detalles</button>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- SPECS BANNER -->
+  <section class="specs-banner" id="specs">
+    <div class="specs-inner">
+      <h2 class="specs-title" data-reveal>¿Por qué importan<br/><em>las especificaciones?</em></h2>
+      <div class="specs-content">
+        <p data-reveal>El procesador (CPU) es el cerebro del equipo: mayor número de núcleos y frecuencia en GHz implica más tareas simultáneas y menor tiempo de respuesta. Los chips modernos como el Apple M4 o el Intel Core Ultra integran además unidades de IA (NPU) capaces de acelerar tareas de machine learning localmente.</p>
+        <p data-reveal>La memoria RAM determina cuántos programas pueden correr a la vez sin perder velocidad. Para edición de video 4K se recomienda un mínimo de 32 GB; para gaming profesional, 16 GB DDR5 sigue siendo el estándar competitivo en 2025.</p>
+        <p data-reveal>El almacenamiento SSD NVMe PCIe 5.0 alcanza velocidades de lectura secuencial superiores a 12,000 MB/s, reduciendo los tiempos de arranque a menos de 5 segundos y agilizando proyectos con activos pesados.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section class="nosotros" id="nosotros">
+    <div class="nosotros-text">
+      <p class="section-tag" data-reveal>— Nuestra historia</p>
+      <h2 data-reveal>DS Store<br/><em>nació en La Paz</em></h2>
+      <p data-reveal>Desde 2018 llevamos tecnología de primer nivel a Bolivia. Somos distribuidores autorizados de las marcas más exigentes y ofrecemos asesoría personalizada para que encuentres exactamente el equipo que tu flujo de trabajo demanda.</p>
+      <p data-reveal>Cada computadora que vendemos pasa por un proceso de verificación de 48 horas antes de llegar a tus manos. Sin atajos, sin compromisos.</p>
+      <a href="#productos" class="btn-secondary" data-reveal>Explorar catálogo →</a>
+    </div>
+    <div class="nosotros-grid">
+      <div class="ns-card"><span class="ns-num" data-count="8">0</span><p>Años en el mercado</p></div>
+      <div class="ns-card"><span class="ns-num" data-count="1200">0</span><p>Clientes satisfechos</p></div>
+      <div class="ns-card"><span class="ns-num" data-count="48">0</span><p>Horas de verificación</p></div>
+      <div class="ns-card"><span class="ns-num" data-count="30">0</span><p>Marcas disponibles</p></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-logo">DS<span>Store</span></div>
+      <p>La Paz, Bolivia · contacto@dsstore.bo</p>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 DS Store. Todos los derechos reservados. @DAVIDAP</p>
+      <p>Diseño: Tecnología de Élite</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
